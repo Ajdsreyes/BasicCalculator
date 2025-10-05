@@ -40,7 +40,7 @@ namespace Calculator
                     total = num1 / num2;
                     break;
                 default:
-                    Console.WriteLine("Invalid Operator!!!");
+                    Console.WriteLine("Invalid Operator! Please choose valid operation.");
                     valid = false;
                     break;
             }
