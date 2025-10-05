@@ -8,10 +8,10 @@ namespace Calculator
     {
         static void Main(string[] args)
         {
-            int num1;
-            int num2;
+            double num1, num2;
+            double total = 0;
+            bool valid = true;
             char op;
-
 
             Console.WriteLine("Welcome to Calculator!");
 
@@ -24,8 +24,6 @@ namespace Calculator
             Console.WriteLine("Enter your second number: ");
             num2 = Convert.ToInt32(Console.ReadLine());
 
-            bool valid = true;
-            int total = 0;
 
             switch (op)
             {
