@@ -38,6 +38,9 @@ namespace Calculator
                     break;
                 case '/':
                     total = num1 / num2;
+                     break;
+                case '%':
+                    total = num1 % num2;
                     break;
                 default:
                     Console.WriteLine("Invalid Operator! Please choose valid operation.");
